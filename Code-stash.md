@@ -2,7 +2,8 @@ fully 32-bit dot product line test (determine which side of a line a point is on
 
 
 
-```s8 point_sign_fix32(f32 x, f32 y, f32 v1_x_f16, f32 v1_y_f16, f32 v2_x_f16, f32 v2_y_f16) {
+```
+s8 point_sign_fix32(f32 x, f32 y, f32 v1_x_f16, f32 v1_y_f16, f32 v2_x_f16, f32 v2_y_f16) {
 
    f32 ndx = v2_x - v1_x;
    if(ndx == 0) {
@@ -44,6 +45,7 @@ fully 32-bit dot product line test (determine which side of a line a point is on
 
     return 1;
    
-}```
+}
+```
 
 
